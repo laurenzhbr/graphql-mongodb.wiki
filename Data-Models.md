@@ -17,7 +17,7 @@ In the following you can investigate the underlying data models.
 ## Organization
 ![](https://github.com/laurenzhbr/graphql-mongodb/blob/main/uml_diagramms/images/Organization.png)
 
-##GeographicAddress
+## GeographicAddress
 ![](https://github.com/laurenzhbr/graphql-mongodb/blob/main/uml_diagramms/images/GeographicAddress.png)
 
 
